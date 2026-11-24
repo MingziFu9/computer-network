@@ -191,6 +191,22 @@ GigabitEthernet0/2     unassigned      YES unset  administratively down down    
 
 排查完要写**故障记录**：时间、现象、影响范围、排查过程、原因、处理方法、预防措施。下次遇到同样的问题，几分钟就能解决；记录多了，就是单位自己的“案例库”。
 
+??? microvideo "思维工具微课｜谁动了交换机？　4 分 18 秒"
+
+    <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/n4.jpg">
+      <source src="../../assets/video/n4.mp4" type="video/mp4">
+    </video>
+
+    **这一集的思维工具：改一处，记一笔。** 什么时候用：动一个正在运行的东西。怎么用：一次一处，测完就记。局限：越急越容易省掉。
+
+    **看完选两件做：**
+
+    - 玩一玩：在模拟器里改一处、测一次、记一笔。
+    - 审一审 AI：让它给改动步骤，看有没有备份和记录。
+    - 想一想自己：给自己建一份改动记录。
+
+    <p class="mv-note">本片配音和部分画面由 AI 生成。</p>
+
 ## 12.3 网络优化（了解） { #123 }
 
 网络能用之后，还要好用。常见的优化方向：
