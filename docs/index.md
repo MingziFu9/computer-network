@@ -9,6 +9,22 @@
     4 学分 · 72 学时（理论 60 学时 + 实验 12 学时） · 第 2 学期 · 12 章 · 36 个实验 · 期末闭卷
 <!-- course:end -->
 
+<!-- showcase:start -->
+## 先玩一玩
+
+<p class="sc-tagline">输入网址之后，世界发生了什么</p>
+
+<div class="showcase" aria-label="精选交互动画">
+<ol class="sc-list">
+<li data-sim="sims/after-url/main.html" data-video="assets/showcase/after-url" data-title="输入网址之后" data-play="DNS、TCP、HTTP 依次登场。"><img src="assets/showcase/after-url.jpg" alt="输入网址之后截图" loading="lazy"><p class="sc-hook">按下回车后的 1 秒里，数据走了多少站？</p><p><b>输入网址之后</b>　DNS、TCP、HTTP 依次登场。</p><p><a href="sims/after-url/main.html">打开动画</a>　<a class="sc-chap" href="chapters/10-application/" title="第 10 章 应用层：域名、网页与常用服务">去读第10章 →</a></p></li>
+<li data-sim="sims/handshake/main.html" data-video="assets/showcase/handshake" data-title="三次握手与四次挥手" data-play="序号和确认号一条条展开。"><img src="assets/showcase/handshake.jpg" alt="三次握手与四次挥手截图" loading="lazy"><p class="sc-hook">看一条 TCP 连接从建立到关闭</p><p><b>三次握手与四次挥手</b>　序号和确认号一条条展开。</p><p><a href="sims/handshake/main.html">打开动画</a>　<a class="sc-chap" href="chapters/09-transport/" title="第 9 章 传输层：TCP 与 UDP">去读第9章 →</a></p></li>
+<li data-sim="sims/encapsulation/main.html" data-video="assets/showcase/encapsulation" data-title="层层装信封" data-play="每过一层，多一个“信封头”。"><img src="assets/showcase/encapsulation.jpg" alt="层层装信封截图" loading="lazy"><p class="sc-hook">一个网页请求，被装进了几层信封？</p><p><b>层层装信封</b>　每过一层，多一个“信封头”。</p><p><a href="sims/encapsulation/main.html">打开动画</a>　<a class="sc-chap" href="chapters/02-architecture/" title="第 2 章 网络体系结构：分层与协议">去读第2章 →</a></p></li>
+<li data-sim="sims/dijkstra/main.html" data-video="assets/showcase/dijkstra" data-title="最短路径" data-play="一步一步确定每个路由器的最短距离。"><img src="assets/showcase/dijkstra.jpg" alt="最短路径截图" loading="lazy"><p class="sc-hook">路由器怎样一圈圈算出最近的路？</p><p><b>最短路径</b>　一步一步确定每个路由器的最短距离。</p><p><a href="sims/dijkstra/main.html">打开动画</a>　<a class="sc-chap" href="chapters/07-routing/" title="第 7 章 路由：数据包怎么找路">去读第7章 →</a></p></li>
+<li data-sim="sims/phishing-quiz/main.html" data-video="assets/showcase/phishing-quiz" data-title="钓鱼识别闯关" data-play="每题都附破绽解析。"><img src="assets/showcase/phishing-quiz.jpg" alt="钓鱼识别闯关截图" loading="lazy"><p class="sc-hook">这封邮件可信还是钓鱼？你能答对几题？</p><p><b>钓鱼识别闯关</b>　每题都附破绽解析。</p><p><a href="sims/phishing-quiz/main.html">打开动画</a>　<a class="sc-chap" href="chapters/11-security/" title="第 11 章 网络安全">去读第11章 →</a></p></li>
+</ol>
+</div>
+<!-- showcase:end -->
+
 ## 这本书讲什么
 
 刷短视频、扫码付款、视频会议、调用大模型，背后都是计算机网络。数据怎样从你的手机走到千里之外的服务器？家里 WiFi 为什么时快时慢？一家公司的网络该怎么规划、出了故障从哪里查起？这些就是本书要回答的问题。
