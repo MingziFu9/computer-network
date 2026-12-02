@@ -288,7 +288,7 @@ NAT 只是缓解 IPv4 地址不足的权宜之计，根本出路是第 6 章的 
 
 所以，家里“上不了网”时，可以按这几个功能逐一排查：WiFi 连上了吗（无线）？拿到地址了吗（DHCP）？能 ping 通路由器吗（局域网）？路由器拨号成功了吗（PPPoE）？
 
-??? microvideo "思维工具微课｜网上不去了，先查哪里？　5 分 11 秒"
+??? microvideo "思维工具微课｜网上不去了，先查哪里？　2 分 31 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/n3.jpg">
       <source src="../../assets/video/n3.mp4" type="video/mp4">

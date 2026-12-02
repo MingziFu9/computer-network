@@ -4,7 +4,7 @@
 - id: N1
   title: 一封信，为什么要过那么多道手？
   tool: 分层拆解
-  duration: '4:23'
+  duration: '2:26'
   summary: 一条消息穿过十几种设备只要一秒，用分层拆解理解网络体系结构。
   chapter: 2
   section: '2.2'
@@ -14,7 +14,7 @@
 - id: N2
   title: 地址分完了，才发现不够用
   tool: 验收标准先行
-  duration: '4:09'
+  duration: '2:42'
   summary: 地址平均分给四个部门，研发部却不够用：先摸清需求再划分子网。
   chapter: 6
   section: '6.5'
@@ -24,7 +24,7 @@
 - id: N3
   title: 网上不去了，先查哪里？
   tool: 分层拆解
-  duration: '5:11'
+  duration: '2:31'
   summary: 重装、杀毒折腾一小时，原来是网线松了：排查故障要按层次从下往上查。
   chapter: 8
   section: '8.5'
@@ -34,7 +34,7 @@
 - id: N4
   title: 谁动了交换机？
   tool: 改一处，记一笔
-  duration: '4:18'
+  duration: '2:30'
   summary: 一口气改了三处交换机设置又没记，出了问题改不回去：改一处，记一笔。
   chapter: 12
   section: '12.2'
@@ -44,7 +44,7 @@
 - id: N5
   title: 一封“总经理”发来的邮件
   tool: 三问来源
-  duration: '4:18'
+  duration: '2:26'
   summary: 一封冒充总经理的催款邮件，教你转账前先问清信息来源。
   chapter: 11
   section: '11.5'
@@ -54,7 +54,7 @@
 - id: N6
   title: 说出去的话，对方收到了吗？
   tool: 先留退路
-  duration: '4:06'
+  duration: '2:37'
   summary: 说了不等于对方收到了，从“确认回复”看懂可靠传输，给沟通留好退路。
   chapter: 9
   section: '9.5'

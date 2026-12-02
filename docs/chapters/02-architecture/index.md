@@ -128,7 +128,7 @@ flowchart TB
 
 计算机网络各层及其协议的集合，叫作网络的[**体系结构**](../../appendix/glossary.md#g-体系结构 "计算机网络各层及其协议的集合"){ .term }。它规定了网络应该分几层、每层做什么，但不规定具体用什么硬件和软件实现。历史上影响最大的体系结构有两个：OSI 七层模型和 TCP/IP 模型。
 
-??? microvideo "思维工具微课｜一封信，为什么要过那么多道手？　4 分 23 秒"
+??? microvideo "思维工具微课｜一封信，为什么要过那么多道手？　2 分 26 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/n1.jpg">
       <source src="../../assets/video/n1.mp4" type="video/mp4">

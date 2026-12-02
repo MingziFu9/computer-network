@@ -309,7 +309,7 @@ TCP 在不可靠的 IP 之上实现可靠传输，靠的是三样东西（考点
 
 在 `tcp_udp_chat.pcap` 第 1 帧中，小林的电脑通告的窗口是 64 240 字节，表示它最多能接收这么多还没处理的数据。
 
-??? microvideo "思维工具微课｜说出去的话，对方收到了吗？　4 分 06 秒"
+??? microvideo "思维工具微课｜说出去的话，对方收到了吗？　2 分 37 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/n6.jpg">
       <source src="../../assets/video/n6.mp4" type="video/mp4">

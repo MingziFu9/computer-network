@@ -191,7 +191,7 @@ GigabitEthernet0/2     unassigned      YES unset  administratively down down    
 
 排查完要写**故障记录**：时间、现象、影响范围、排查过程、原因、处理方法、预防措施。下次遇到同样的问题，几分钟就能解决；记录多了，就是单位自己的“案例库”。
 
-??? microvideo "思维工具微课｜谁动了交换机？　4 分 18 秒"
+??? microvideo "思维工具微课｜谁动了交换机？　2 分 30 秒"
 
     <video class="mv-video" controls preload="none" playsinline poster="../../assets/video/n4.jpg">
       <source src="../../assets/video/n4.mp4" type="video/mp4">
